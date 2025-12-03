@@ -1,7 +1,0 @@
-Flask==3.1.1
-flask-cors==6.0.1
-Flask-MySQLdb==1.0.1
-Flask-Session==0.4.0
-Flask-SQLAlchemy==3.1.1
-html5lib==1.1
-
