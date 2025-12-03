@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Buy Chocolates</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark premium-nav">
+    <div class="container">
+        <div class="collapse navbar-collapse" id="navContent">
+            <ul class="navbar-nav ms-auto">
+    <a href="/inventory" class="nav-link">Inventory</a>
+    <a href="/buy" class="nav-link">Buy</a>
+    <a href="/cart" class="nav-link">Cart</a>
+   <a href="/logout" class="nav-link">Logout</a>
+    </ul>
+        </div>
+</div>
+</nav>
+
+<h2 style="margin-left:20px;">Buy Chocolates</h2>
+
+<p style="color:green; margin-left:20px;">{{ message }}</p>
+
+{% for c in chocolates %}
+<div class="choco-card">
+    <h3>{{ c.c_name }}</h3>
+    <p>Price: ₹{{ c.c_price }}</p>
+    <p>Stock: {{ c.get_stock() }}</p>
+
+    <form method="POST">
+        <input type="hidden" name="choice" value="{{ loop.index }}">
+        <input type="number" name="qty" placeholder="Quantity" required>
+        <button class="btn" type="submit" name="action" value="buy">Add to Cart</button>
+    </form>
+</div>
+{% endfor %}
+
+</body>
+</html>

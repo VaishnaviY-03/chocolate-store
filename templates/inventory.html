@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Inventory</title>
+    <link rel="stylesheet" href="../static/style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark premium-nav">
+    <div class="container">
+        <div class="collapse navbar-collapse" id="navContent">
+            <ul class="navbar-nav ms-auto">
+    <a href="/inventory" class="nav-link">Inventory</a>
+    <a href="/buy" class="nav-link">Buy</a>
+    <a href="/cart" class="nav-link">Cart</a>
+   <a href="/logout" class="nav-link">Logout</a>
+    </ul>
+        </div>
+</div>
+</nav>
+
+<h2 style="margin-left:20px;">Available Chocolates</h2>
+
+<div class="choco-list">
+    <ul>
+        {% for c in chocolates %}
+        <li>{{ c.c_name }} – ₹{{ c.c_price }} (Stock: {{ c.get_stock() }})</li>
+        {% endfor %}
+    </ul>
+</div>
+
+</body>
+</html>

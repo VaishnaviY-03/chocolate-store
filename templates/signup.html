@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Signup</title>
+    <link rel="stylesheet" href="../static/style.css">
+</head>
+<body>
+
+<div class="box">
+    <h2>Create Account</h2>
+    <p class="msg">{{ message }}</p>
+
+    <form method="POST">
+        <input type="text" name="username" placeholder="Username" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <input type="password" name="password" placeholder="Password" required>
+
+        <button class="btn" type="submit">Sign Up</button>
+    </form>
+
+</div>
+
+</body>
+</html>
